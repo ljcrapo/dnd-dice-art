@@ -1,0 +1,14 @@
+{
+    "name": "dnd-dice-art",
+    "version": "0.0.1",
+    "description": "Pixel art dice faces and tumble animations for the D&D dice roller tutorial",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "art.ts"
+    ],
+    "supportedTargets": [
+        "arcade"
+    ]
+}
